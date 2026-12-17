@@ -1,0 +1,20 @@
+{
+  "name": "Bucket Media",
+  "version": "1.1.0",
+  "description": "Serves the media library from an S3-compatible bucket (Cloudflare R2, Amazon S3, Backblaze B2, Wasabi, DigitalOcean Spaces), keeping local copies.",
+  "author": "Takkufy",
+  "author_uri": "https://takkufy.com",
+  "plugin_uri": "https://takkufy.com",
+  "license": "MIT",
+  "text_domain": "bucket-media",
+  "runtime": "js",
+  "entry": "plugin.js",
+  "permissions": ["network", "uploads", "site", "content:read", "admin"],
+  "network": [
+    "*.r2.cloudflarestorage.com",
+    "*.amazonaws.com",
+    "*.backblazeb2.com",
+    "*.wasabisys.com",
+    "*.digitaloceanspaces.com"
+  ]
+}
